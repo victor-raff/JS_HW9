@@ -1,0 +1,64 @@
+/* styles.css */
+/* Styles for the resume webpage */
+
+/* ===== GLOBAL STYLES ===== */
+* {
+    box-sizing: border-box;
+}
+
+/* ===== COLORS, FONTS, AND SPACING ===== */
+
+/* ===== MAIN GRID LAYOUT ===== */
+
+/* ===== HEADER ===== */
+
+
+/* Prevents scrollbars from appearing when resizing the window */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* ===== SIDEBAR ===== */
+.navbar-brand, h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-link {
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: lightskyblue;
+}
+
+
+
+/* card styles */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    background-color: lightskyblue;
+}
+
+
+
+
+
+/* ===== RESUME BUTTON TRANSITION ===== */
+
+.btn {
+    transition: transform 0.3s ease, background-color 0.3s ease, border-radius 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: lightskyblue;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+

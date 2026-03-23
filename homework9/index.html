@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<!-- root element  -->
+<html>
+    <!-- head section -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- web title -->
+    <title>
+        Personal Portfolio
+    </title>
+    <!-- Bootstrap CSS-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+    <!-- body section -->
+<body>
+
+
+
+
+    <!-- add tag for greeting message-->
+    <h2 id="greeting"></h2>
+
+
+
+
+    <!-- main heading -->
+     <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary bg-gradient">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">My Personal Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+                
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul id="navList" class="navbar-nav ms-auto"></ul>
+                        <a id="resumeBtn" class="btn btn-light ms-2" href="https://docs.google.com/document/d/1wx3QKLiUvXT76TD23kl93-CScEIhczJisFGwD4quiPU/export?format=pdf" target="_blank">
+                            Download Victor Raffanelli's Resume
+                        </a>
+                        <p id="downloadCount" class="text-center mt-2">Resume Download: 0</p>
+            </div>
+        </div>
+    </nav>
+
+
+        <!-- Introduction Section -->
+        <div class = "container mt-4 p-4 bg-light rounded shadow-sm">
+            <div class="row">
+                <div class="col-12">
+                    <section id="introduction" class="mb-4">
+                        <h2 class="text-center fw-bold">Introduction</h2>
+                            <p class="lead text-center">
+                                My Name is Victor Raffanelli, and I am a computer science major at NAU. I am an efficient student and a quick thinker who thrives in mathematical and logistic environments. Curiosity about computer logic and operations close to the hardware motivated me to pursue computer science. I am especially proficient in Assembly and discrete mathematics, and have a higher than standard comprehension of binary arithmetic, sequencing, algorithm efficiency and optimization. 
+                            </p>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+        <div class="my-5"> </div>
+
+
+        <!-- Skills Section -->
+        <div class="my-5"> </div>
+
+            <section id="skills" class="mb-5">
+                <h2 class="text-center mb-4 fw-bold text-dark">
+                    Skills
+                </h2>
+
+                <!-- add skills form-->
+                <div class="text-center mb-3">
+                    <input type="text" id="skillInput" placeholder="Enter a new skill" class="form-control w-50 d-inline">
+                    <button id="addSkillBtn" class="btn btn-primary">Add Skill</button>
+                </div>
+
+                <div id = "skillsContainer" class="row row-cols-1 row-cols-md-4 g-3">
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body">C</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body">Python</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body">Assembly</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body">Linux</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body">Git</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body">Debugging</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body fw-bold">Problem Solving</div>
+                        </div>
+                    </div>
+
+                    <div class = "col">
+                        <div class="card text-center h-100">
+                            <div class = "card-body fw-bold">Logical Analysis</div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+        <div class="my-5"> </div>
+        
+        <!-- Projects Section -->
+            <button id="sortBtn" class="btn btn-secondary mb-3">Sort by Deadline</button>
+            <section id="projects" class="mb-5">
+                <h2 class="text-center mb-4 fw-bold text-dark">
+                    Projects
+                </h2>
+                <br>
+
+
+                <div id="projectsContainer" class="row row-cols-1 row-cols-md-2 g-4">
+
+                </div>
+            </section>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h2 class="card-title">Ongoing Project: Creating a Game</h2>
+                                <p class="card-text">
+                                    Deadline: <span id="deadline-date">April 15, 2026</span>
+                                </p>
+                                <p class="card-text">
+                                    Days remaining: <span id="days-remaining"></span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+            
+
+        <!-- Education/Experience Section -->
+
+            <section id="education-experience" class="mb-5">
+                <h2 class="text-center mb-4 fw-bold text-dark">
+                    Education & Experience
+                </h2>
+                <div id="tablesContainer"></div>
+            </section>
+
+    <!-- footer with contact information -->
+    <footer class = "bg-secondary bg-gradient text-white mt-4" id= "contact-information">
+        <div class ="container p-4">
+            <div class="row">
+                <div class="col text-center fw-bold">
+
+                    <!-- Contact Information -->
+                    <h2 class="fw-bold text-center mb-4 text-dark">
+                        Contact Information
+                    </h2>
+                        <p class="mb-0">
+                            <u>Email:</u> <a class="text-white" href="mailto:vraffanelli@gmail.com">vraffanelli@gmail.com</a>
+                            <br>
+                            <u>Phone:</u> <a class="text-white" href="tel:4807171999">(480) 717-1999</a>
+                            <br>
+                            <u>LinkedIn:</u> <a class="text-white" href="https://www.linkedin.com/in/victor-raffanelli-031528393">VictorRaffanelliLinkedIn</a>
+                        </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<!-- Bootstrap JS-->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+
+
+</html>
